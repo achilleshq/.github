@@ -59,7 +59,7 @@ public issue. The full policy is in
 ## Support
 
 For a bug in one of the public repositories, open an issue on that repository.
-For anything else, email [support@credda.io](mailto:support@credda.io).
+For anything else, email [support@achilleshq.ai](mailto:support@achilleshq.ai).
 [SUPPORT.md](https://github.com/achilleshq/.github/blob/main/SUPPORT.md) says
 which channel handles what.
 
