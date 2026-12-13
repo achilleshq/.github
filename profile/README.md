@@ -51,7 +51,7 @@ The engine is private. The repositories below are public.
 ## Security
 
 Report a vulnerability privately to
-[security@credda.io](mailto:security@credda.io?subject=Security%20disclosure),
+[security@achilleshq.ai](mailto:security@achilleshq.ai?subject=Security%20disclosure),
 or open a private security advisory on the repository it affects. Never in a
 public issue. The full policy is in
 [SECURITY.md](https://github.com/achilleshq/.github/blob/main/SECURITY.md).
@@ -59,7 +59,7 @@ public issue. The full policy is in
 ## Support
 
 For a bug in one of the public repositories, open an issue on that repository.
-For anything else, email [support@credda.io](mailto:support@credda.io).
+For anything else, email [support@achilleshq.ai](mailto:support@achilleshq.ai).
 [SUPPORT.md](https://github.com/achilleshq/.github/blob/main/SUPPORT.md) says
 which channel handles what.
 

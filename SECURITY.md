@@ -10,23 +10,18 @@ This file is the org-wide default for every repository under
 
 ## Reporting a vulnerability
 
-Email [security@credda.io](mailto:security@credda.io?subject=Security%20disclosure)
+Email [security@achilleshq.ai](mailto:security@achilleshq.ai?subject=Security%20disclosure)
 with the subject "Security disclosure" and the details. If you'd rather, open a
 private
 [GitHub security advisory](https://docs.github.com/en/code-security/security-advisories)
 on the repository it affects.
 
-`security@credda.io` is a small internal group, not a personal mailbox. It
+`security@achilleshq.ai` is a small internal group, not a personal mailbox. It
 accepts mail from outside the company and its archive is not readable outside
 that group, because a vulnerability report is the most sensitive mail we get.
 
-It is the same address we publish under RFC 9116, so you can confirm this file
-against a served artifact rather than trusting a document in a repository:
-
-- [`achilleshq.ai/.well-known/security.txt`](https://achilleshq.ai/.well-known/security.txt)
-- [`api.credda.io/.well-known/security.txt`](https://api.credda.io/.well-known/security.txt)
-
-If either disagrees with this file, trust the served `security.txt`.
+No `security.txt` (RFC 9116) is served for this address yet, so this file is
+the reference.
 
 **Please don't report vulnerabilities through public GitHub issues, pull
 requests, discussions, or social media.** Give us a chance to fix an issue
@@ -84,7 +79,7 @@ standard we apply outward and not inward is marketing.
 
 **In scope**
 
-- The engine in [`core`](https://github.com/achilleshq/core). It is private, so
+- The engine in `core`. It is private, so
   most reports about it will come from its observable behaviour (the published
   engine artifact, a run's output, or the sandbox) rather than from reading the
   source. That is fine; report what you observed.
@@ -93,7 +88,7 @@ standard we apply outward and not inward is marketing.
   pinning, the OIDC exchange, and the permission grant a workflow makes to it.
 - [`ci-verdict`](https://github.com/achilleshq/ci-verdict),
   [`repro-check`](https://github.com/achilleshq/repro-check), and the console and
-  site in [`web`](https://github.com/achilleshq/web).
+  site in `web` (private).
 - The hosts `credda.io`, `api.credda.io` and `backend.credda.io`, which carry
   accounts, organisations and billing.
 
@@ -147,7 +142,7 @@ degrading the service for others, and giving us a reasonable window to remediate
 before public disclosure.
 
 If you're unsure whether something is in scope or in bounds, email
-**security@credda.io** and ask first.
+**security@achilleshq.ai** and ask first.
 
 ## What the architecture already commits to
 
