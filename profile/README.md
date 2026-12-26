@@ -26,8 +26,7 @@
 
 <p align="center"><b>Code Security and Quality for the Agentic Era.</b></p>
 
-**Status: pre-release.** Achilles is not sold or installable today. We are
-building it with a small group of early teams.
+**Status: pre-release.** Achilles is not sold today.
 
 ## What we are building
 
